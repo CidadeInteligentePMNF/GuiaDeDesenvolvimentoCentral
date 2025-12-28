@@ -13,4 +13,7 @@ A única sessão que SEMPRE deverá possuir um arquivo para sí é a README, que
 As sessões acima poderão estar em arquivos dentro do repositório ou dentro de uma wiki criada para o projeto.
 
 
+
+#Decisões de projeto
+
 As decisões tomadas para a organização dos projetos podem ser documentadas utilizando o padrão ADR (que está descrito nesse [Repositório](https://github.com/joelparkerhenderson/architecture-decision-record)
