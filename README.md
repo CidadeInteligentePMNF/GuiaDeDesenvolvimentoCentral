@@ -12,8 +12,26 @@ A única sessão que SEMPRE deverá possuir um arquivo para sí é a README, que
 
 As sessões acima poderão estar em arquivos dentro do repositório ou dentro de uma wiki criada para o projeto.
 
+## Tecnologias
+  - Esta seção deverá conter uma explicação das tecnologias mais importantes para o projeto em questão. Sejam elas frameworks, bibliotecas, etc...
+  - Para cada tecnologia, ela deverá ter uma explicação sobre o que ela é, por que está sendo utilizada, como ela é organizada e explicações ou links para explicações de como ser utilizdas. 
+
+## Guia do Projeto 
+  - Esta seção deverá conter uma explicação mais aprofundada sobre o projeto que o README. Ela deve explicar a organização do código do projeto, onde cada seção do código deve estar contida, qual a função de cada parte do programa, além uma explicação sobre as features atuais e planejadas.
+
+## Guia de Estilo
+  - O guia de estilo deverá conter no mínimo 2 seções, sendo elas: Estilo de Código e Estilo de Contribuição. O guia de estilo poderá conter outras seções conforme a necessidade do projeto, alguns exemplos são: Estilo de Interface, Estilo de Endpoints, etc...
+    - Estilo de Código: Esta seção deverá conter como o código deverá ser estruturado. Isso inclui nomeação de arquivos, classes, funções e variáveis, como os blocos de código devem ser organizados, qual a organização dos arquivos do projeto, espaçamento, tabulação, etc...
+    - Estilo de Contribuição: Esta seção deverá conter todas as intruções de como as contribuições aos projetos devem ser feitas. Caso o projeto esteja em algum repositório, essas instruções conterão informações como: qual o padrão de mensagem de commit, como os commits devem estar organizados, se o projeto permitirá commits diretamente ou se serão necessários Pull Requests/Merge Requests.
+    - Estilo de Interface: Esta seção poderá conter um guia sobre o padrão da interface do programa e como novas interfaces deverão se parecer.
+    - Estilo de Endpoint: Esta seção poderá conter um guia sobre como os endpoints dos projetos devem ser expostos externamente, qual a estrutura dos links possívis e como eles serão organizados
+
+## Guia de Segurança
+  - Esta seção deverá conter os padrões de segurança do projeto e todas as ações que devem ou não devem ser tomadas para que o projeto se mantenha seguro.
 
 
 # Decisões de projeto
 
 As decisões tomadas para a organização dos projetos podem ser documentadas utilizando o padrão ADR (que está descrito nesse [Repositório](https://github.com/joelparkerhenderson/architecture-decision-record)
+
+
